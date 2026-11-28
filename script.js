@@ -26,6 +26,7 @@ const products = {
     { id: "Rani", name: "راني", price: 100 ,image:"./assets/img/Rani.png"},
     { id: "kenya250", name: "كينزا 250", price: 70, image:"./assets/img/Kenza250.jpg" }
   ],
+
   pastry: [
     { id: "Falafel", name: "فلافل", price: 100 ,image:"./assets/img/Falafel.jpg"},
     { id: "cheese50", name: "محمرة", price: 50 ,image:"./assets/img/Mohammarah.webp"},
